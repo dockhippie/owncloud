@@ -1,4 +1,4 @@
-FROM webhippie/php-apache:latest@sha256:4c0834fc428b946fd0a4416d31dc4bfc746dfc119deae59708585eb9770c3a95
+FROM webhippie/php-apache:latest@sha256:e7f93227f296da6e5ef095d8cfbd39a71f791d92323dfc9b48b328edb23c45d0
 MAINTAINER Thomas Boerger <thomas@webhippie.de>
 
 VOLUME ["/app/data", "/app/config", "/app/custom"]
